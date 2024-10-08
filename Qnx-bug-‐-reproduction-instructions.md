@@ -22,7 +22,7 @@ Build the project:
 
 ```
 cd cyclonedds
-wget https://gist.githubusercontent.com/vcomito-apexai/ccd28c7ffbcf2fd4f8ebc5f51a6281f3/raw/324018268e0054aeb0be3777b973329169e5e24f/build_reproducer_cmake.bash -O build_reproducer_cmake.bash
+wget https://gist.githubusercontent.com/vcomito-apexai/ccd28c7ffbcf2fd4f8ebc5f51a6281f3/raw/61a5b0f9f0ba1deeaa6f6175e69138226b1c742a/build_reproducer_cmake.bash -O build_reproducer_cmake.bash
 bash ./build_reproducer_cmake.bash
 ```
 
