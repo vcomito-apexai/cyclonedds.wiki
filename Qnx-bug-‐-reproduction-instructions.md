@@ -16,6 +16,7 @@ Export the environment variables pointing at your QNX 7.1 toolchain (assumption:
 ```
 export QNX_host="/qnx_sdp/installation/dir/qos22_2/host/linux/x86_64/"
 export QNX_TARGET="/qnx_sdp/installation/dir/target/qnx7/"
+```
 
 Build the project:
 
