@@ -23,7 +23,7 @@ Build the project:
 ```
 cd cyclonedds
 wget https://gist.githubusercontent.com/vcomito-apexai/ccd28c7ffbcf2fd4f8ebc5f51a6281f3/raw/a08b3b65f2bd2a0a050843ed292dec684bad885d/build_reproducer_cmake.bash -o build_reproducer_cmake.bash
-./build_reproducer_cmake.bash
+bash ./build_reproducer_cmake.bash
 ```
 
 As a result, `build_and_install_qnx.tar.gz` will be created. Copy this archive to the target
